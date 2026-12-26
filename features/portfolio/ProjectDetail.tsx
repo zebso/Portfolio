@@ -29,12 +29,15 @@ export function ProjectDetail({
                   {content.openDemo}
                 </ButtonLink>
               ) : null}
-              <ButtonLink href={project.repository} variant="secondary">
-                {content.repository}
-              </ButtonLink>
+              {project.repository ? (
+                <ButtonLink href={project.repository} variant="secondary">
+                  {content.repository}
+                </ButtonLink>
+              ) : null}
             </div>
           </div>
           <ProjectImage
+            illustration={project.previewAlt ? { src: project.thumbnail, alt: project.previewAlt } : undefined}
             previewLabel={common.interfacePreviewLabel}
             status={project.status}
             title={project.title}

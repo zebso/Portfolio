@@ -62,9 +62,16 @@
   font-size: 1.25rem;
 }
 
-.heroPanel p:last-child {
+.heroPanel > p:not(.cardMeta) {
   margin: var(--space-3) 0 0;
   color: var(--text-secondary);
+}
+
+.heroPanelLink {
+  display: inline-block;
+  margin-top: var(--space-3);
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
 }
 
 .span-3 {

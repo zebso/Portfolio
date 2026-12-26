@@ -2,6 +2,28 @@ import type { Project } from "@/types/portfolio";
 
 export const projects: Project[] = [
   {
+    title: "VeFIG",
+    slug: "vefig",
+    description: "Draw a circuit, plot a set of measurements, and export both as SVG figures for a lab report. The desktop editor runs in your browser without an account.",
+    status: "Public guest release",
+    year: "2026",
+    thumbnail: "/projects/vefig.svg",
+    previewAlt: "Example: a resistor–capacitor circuit beside its charging curve.",
+    tags: ["Engineering", "Drawing", "Lab reports"],
+    technologies: ["TypeScript", "SVG", "Vite"],
+    repository: "",
+    demo: "https://vefig.vercel.app/",
+    updatedAt: "2026-12-25",
+    tagline: "From circuit bench to lab report.",
+    overview: "VeFIG is a desktop browser editor for figures that belong in a lab report: circuit diagrams, dimensioned shapes, and graphs made from measurements.",
+    problem: "Drawing a circuit in presentation software means lining up terminals by eye. Pasting it into a report adds a second question: is it still the size you drew?",
+    research: "Two everyday tasks guided the editor: connect components into a circuit, and turn a table of measurements into a graph that fits the same report.",
+    design: "The page has a physical size and a ruler. The component library supplies circuit symbols with terminals, so wires can connect to a defined point.",
+    development: "The drawing and graph workspaces both export SVG. One works with shapes and circuit symbols; the other starts from tabular data.",
+    result: "The public guest edition (v0.1.1) runs without a login. Files can be exported to your computer and imported again to continue editing. This release does not use cloud storage.",
+    reflection: "Zooming in should help position a wire, not change the size of the finished figure. Keeping the page dimensions separate from the view makes that distinction explicit."
+  },
+  {
     title: "Hugg!",
     slug: "hugg",
     description:

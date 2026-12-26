@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" fill="none">
+  <defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.15" fill="#4c595a"/></pattern></defs>
+  <path fill="#12191a" d="M0 0h720v360H0z"/><path fill="url(#grid)" d="M0 65h720v248H0z"/>
+  <g stroke="#526263"><path d="M0 62h720M0 313h720M366 63v250"/></g>
+  <g fill="#b8cec7" font-family="monospace" font-size="15" letter-spacing="2"><text x="26" y="39">VeFIG  /  FIG. 01</text><text x="26" y="343">01  /  RC</text><text x="393" y="343">02  /  V(t)</text></g>
+  <g stroke="#e8f0eb" stroke-width="3.5" stroke-linejoin="round"><path d="M60 152h41l7-11 11 22 11-22 11 22 11-22 7 11h124m-54 0v48m-17 0h34m-34 9h34m-17 0v41m-16 0h32m-26 7h20m-15 7h10"/><circle cx="54" cy="152" r="6"/><circle cx="289" cy="152" r="6"/></g><circle cx="229" cy="152" r="5" fill="#9dd6bf"/>
+  <g stroke="#aebcba" stroke-width="2"><path d="M424 114v134h237"/></g><path d="M424 142h225" stroke="#6a7974" stroke-dasharray="5 6"/><path d="M425 247c27-62 55-85 90-95s72-10 133-10" stroke="#9dd6bf" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#c8d5d1" font-family="monospace" font-size="17"><text x="121" y="121">R</text><text x="252" y="209">C</text><text x="403" y="112">V</text><text x="658" y="269">t</text></g>
+</svg>

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import type { PortfolioContent } from "@/data/content";
 
@@ -37,6 +38,7 @@ export function Hero({ content }: HeroProps) {
           <p className="cardMeta">{content.panelMeta}</p>
           <h2>{content.panelTitle}</h2>
           <p>{content.panelText}</p>
+          <Link className="heroPanelLink" href="/projects/vefig">{content.panelAction} <span aria-hidden="true">↗</span></Link>
         </aside>
       </div>
     </section>

@@ -31,6 +31,7 @@ export function ProjectGrid({
           title={project.title}
         >
           <ProjectImage
+            illustration={project.previewAlt ? { src: project.thumbnail, alt: project.previewAlt } : undefined}
             previewLabel={common.interfacePreviewLabel}
             status={project.status}
             title={project.title}

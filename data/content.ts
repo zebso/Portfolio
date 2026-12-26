@@ -73,6 +73,7 @@ export type PortfolioContent = {
       panelMeta: string;
       panelTitle: string;
       panelText: string;
+      panelAction: string;
     };
     featured: {
       kicker: string;
@@ -159,8 +160,22 @@ const japaneseProjectCopy: Record<
     | "development"
     | "result"
     | "reflection"
-  >
+  > & Partial<Pick<Project, "previewAlt" | "status" | "tags">>
 > = {
+  vefig: {
+    description: "回路図を描き、測定値をグラフにして、レポートに使う図をSVGで書き出せます。PCのブラウザで、ログインせずに使えます。",
+    tagline: "実験台から、レポートの図へ。",
+    overview: "VeFIG（ヴィーフィグ）は実験レポートの作図ツールです。回路図、寸法を指定した図形、測定データのグラフをPCのブラウザで作成できます。",
+    problem: "プレゼン用のソフトで回路を描くと、部品の端子と線を目で合わせる必要があります。レポートに貼り付けたとき、描いたとおりの大きさかどうかもわかりにくい。そこが出発点でした。",
+    research: "設計の基準にしたのは、部品を配線して回路図を描くことと、測定値の表から同じレポートに載せるグラフを作ることです。",
+    design: "用紙には実寸と定規があります。ライブラリから配置した回路部品には端子があり、端子を指定して配線できます。",
+    development: "図面側では図形や回路部品を並べ、グラフ側では表のデータを扱います。どちらもSVGとして書き出せます。",
+    result: "公開ゲスト版（v0.1.1）はログイン不要です。図面ファイルをPCにエクスポートし、インポートして編集を続けられます。この版ではクラウド保存を使いません。",
+    reflection: "細部を見やすく拡大しても、完成した図の大きさは変わらない。用紙の寸法と画面の倍率を切り分けることが、レポートの作図では大切でした。",
+    previewAlt: "作図例：抵抗とコンデンサの回路、その充電曲線。",
+    status: "ゲスト版公開中",
+    tags: ["エンジニアリング", "作図", "実験レポート"]
+  },
   hugg: {
     description:
       "ただのSNSではなく、一緒にいる時間をもっと意味のあるものにするためのプラットフォーム。ひとりで瞬間を共有するのではなく、誰かと過ごすことから投稿が始まります。",
@@ -253,7 +268,7 @@ const japaneseWritingPosts = writingPosts.map((post) => ({
 
 const japaneseNowText: Record<string, string> = {
   Building:
-    "Hugg!を通して、一緒にいる時間が少し意味を持つような体験を探っています。",
+    "VeFIGのゲスト版を公開しました。ログインせずに、回路図と測定グラフを作れます。",
   Learning:
     "AIを、考えを整理してプロダクトを早く形にするための相棒として使う方法を試しています。",
   Reading:
@@ -342,14 +357,15 @@ const englishContent: PortfolioContent = {
       eyebrow: "Zebso",
       title: "Technology for more meaningful moments.",
       text:
-        "Zebso is a product-minded developer exploring useful interfaces, AI workflows, and small systems that can grow without becoming messy.",
+        "I build software for things I do by hand. My latest project started with a lab report and a circuit diagram that was harder to draw than it should have been.",
       projectsAction: "View projects",
       focusAction: "Current focus",
       panelLabel: "Current product focus",
       panelMeta: "Current focus",
-      panelTitle: "Hugg!",
+      panelTitle: "VeFIG",
       panelText:
-        "A focused product study around warm, lightweight digital interactions."
+        "A desktop editor for lab reports. Wire a circuit, plot measurements, and export the figure as SVG.",
+      panelAction: "Explore VeFIG"
     },
     featured: {
       kicker: "Featured Projects",
@@ -416,7 +432,7 @@ const englishContent: PortfolioContent = {
         "I don't start with technology. I start with one question: \"How should people feel after using this?\"",
       timelineTitle: "Timeline",
       timelineText:
-        "The current chapter is focused on Hugg!, AI-assisted product workflows, and turning small experiments into durable systems.",
+        "My latest release is VeFIG, a drawing tool I built for lab reports. It brings circuit diagrams and measurement plots into the same workflow.",
       skillsTitle: "Skills",
       skillsText: "Areas that shape the work.",
       skills: [
@@ -470,7 +486,7 @@ const englishContent: PortfolioContent = {
   writingPosts,
   nowItems,
   projectDetail: {
-    openDemo: "Open demo",
+    openDemo: "Open app",
     repository: "Repository",
     tags: "Tags",
     technologies: "Technologies",
@@ -568,14 +584,15 @@ const japaneseContent: PortfolioContent = {
       eyebrow: "Zebso",
       title: "Technology for more meaningful moments.",
       text:
-        "Zebsoは、役に立つインターフェース、AIワークフロー、そして複雑になりすぎず育てていける小さな仕組みを探っている開発者です。",
+        "実際に手を動かす中で、不便に感じたことをソフトウェアにしています。最近のきっかけは、実験レポートに載せる回路図が思ったほど簡単には描けなかったことでした。",
       projectsAction: "View projects",
       focusAction: "Current focus",
       panelLabel: "Current product focus",
       panelMeta: "Current focus",
-      panelTitle: "Hugg!",
+      panelTitle: "VeFIG",
       panelText:
-        "温かく軽やかなデジタルのやり取りを探る、焦点を絞ったプロダクト研究。"
+        "実験レポートのための作図ツール。回路図と測定グラフをPCのブラウザで作り、SVGで書き出せます。",
+      panelAction: "VeFIGの制作ノートへ"
     },
     featured: {
       kicker: "Featured Projects",
@@ -588,8 +605,8 @@ const japaneseContent: PortfolioContent = {
       items: [
         {
           meta: "Building",
-          title: "Hugg!",
-          text: "Hugg!を通して、一緒にいる時間が少し意味を持つような体験を探っています。"
+          title: "VeFIG",
+          text: "VeFIGのゲスト版を公開しました。ログインせずに、回路図と測定グラフを作れます。"
         },
         {
           meta: "Learning",
@@ -663,7 +680,7 @@ const japaneseContent: PortfolioContent = {
         "技術から考え始めるのではなく、まず「使ったあとにどんな気持ちが残るべきか」から考えます。",
       timelineTitle: "Timeline",
       timelineText:
-        "現在はHugg!、AIと進めるプロダクト制作、小さな実験を長く使える仕組みへ育てることに取り組んでいます。",
+        "最近公開したのは、実験レポートのために作ったVeFIGです。回路図の作図と測定グラフの作成を、一つのツールでできるようにしました。",
       skillsTitle: "Skills",
       skillsText: "つくるものの方向性を決める領域。",
       skills: [
@@ -717,7 +734,7 @@ const japaneseContent: PortfolioContent = {
   writingPosts: japaneseWritingPosts,
   nowItems: japaneseNowItems,
   projectDetail: {
-    openDemo: "Open demo",
+    openDemo: "アプリを開く",
     repository: "Repository",
     tags: "Tags",
     technologies: "Technologies",

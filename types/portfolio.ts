@@ -5,11 +5,12 @@ export type Project = {
   status: string;
   year: string;
   thumbnail: string;
+  previewAlt?: string;
   tags: string[];
   technologies: string[];
   repository: string;
   demo: string;
-  startedAt: string;
+  startedAt?: string;
   updatedAt: string;
   tagline: string;
   overview: string;

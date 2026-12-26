@@ -3,8 +3,8 @@ import type { NowItem } from "@/types/portfolio";
 export const nowItems: NowItem[] = [
   {
     label: "Building",
-    title: "Hugg!",
-    text: "Exploring a warmer interaction model for a small product experience."
+    title: "VeFIG",
+    text: "The guest edition is live: draw a circuit and graph its measurements without signing in."
   },
   {
     label: "Learning",
